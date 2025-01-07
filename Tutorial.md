@@ -83,7 +83,3 @@ Any css files you import will automatically be bundled into on big css file and 
 Any images (currently supports `png/webp/jpg`) are also handled automatically using esbuild's file loader. See [this page](https://esbuild.github.io/content-types/#file) for an explanation on how to work with images.
 
 If you require support for another asset type, please raise an issue and I will try to implement it.
-
-## Advanced Options
-
-With the above tutorial, you should be able
