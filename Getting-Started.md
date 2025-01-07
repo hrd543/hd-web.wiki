@@ -52,7 +52,7 @@ Each page must have some body content, and may optionally have subpages, like ou
 
 If you want to customise your 404 pages, you can use the `content404` prop on the page to do so. Providing this will create a `404.html` page at the given location with the given body.
 
-### Using custom components
+## Using custom components
 
 One of the advantages of using jsx over regular html is creating reusable components which can then be used in your pages.
 
