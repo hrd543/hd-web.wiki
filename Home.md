@@ -1,7 +1,3 @@
-Welcome to the hd-web wiki!
-
-Start with the "Getting Started" section to begin creating your first static site!
-
 ## What is it?
 
 A set of open source packages to help you quickly create static websites with a splash of interactivity using the html, css and js you already know.
@@ -36,3 +32,5 @@ If you don't want any interactivity in a component, leave it as-is and no js wil
 If you do want some interactivity, use the `interact` function from `@hd-web/build` (more on that later) to add any number of js functions which will be run on the client on load.
 
 And that's it! Apart from a few specifics, your site will end up being almost entirely vanilla html, css and js which you can port to a different framework (or none at all) if you so choose.
+
+Start with the "Getting Started" section to begin creating your first static site!
