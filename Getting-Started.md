@@ -22,8 +22,8 @@ Add a `routes` object after the `body` prop in your page function, like so
 
 ```
 const App: Page = () => ({
-	body: <div>Hello world!</div>,
-	routes: {}
+  body: <div>Hello world!</div>,
+  routes: {}
 })
 ```
 
@@ -33,12 +33,12 @@ So, if you wanted an about page, you might have:
 
 ```
 const App: Page = () => ({
-	body: <div>Hello world!</div>,
-	routes: {
-		about: () => ({
-			body: <div>About!</div>
-		})
-	}
+  body: <div>Hello world!</div>,
+  routes: {
+    about: () => ({
+      body: <div>About!</div>
+    })
+  }
 })
 ```
 
