@@ -4,7 +4,7 @@ To try it out, run `npm run dev` in order to start a dev server at `localhost:80
 
 When you're done, running `npm run build` will build the site into html, css and js files inside a `build` folder.
 
-### Getting started
+## The Basics
 
 Open `src/index.tsx` and explore the hello world example- it contains a page function, which is the default export.
 
@@ -14,7 +14,7 @@ Try changing the jsx inside the body to see it update on the server (it should r
 
 You've now built your first page, but what if we want to create a subpage, like `example.com/about`?
 
-### Subpages
+## Subpages
 
 In order to create subpages, hd-web uses dynamic routing.
 
@@ -48,7 +48,7 @@ Each page must have some body content, and may optionally have subpages, like ou
 
 (The page functions can be asynchronous, which could be useful if you wanted to fetch a list of blog posts for example)
 
-### 404 Content
+## 404 Content
 
 If you want to customise your 404 pages, you can use the `content404` prop on the page to do so. Providing this will create a `404.html` page at the given location with the given body.
 
@@ -68,7 +68,7 @@ If you've used React before, then this will be familiar as a functional componen
 
 You can then use the component via `<Header />` in any or all of your pages.
 
-### HTML template
+## HTML template
 
 Hd-web uses a single `index.html` file as a template for building all your pages.
 
@@ -76,7 +76,7 @@ If you're using `hd-web/create` (recommended), then this file is ready to go wit
 
 However, you may wish to modify this template to add metadata, or to add things like fonts. as long as you don't edit the `%hd-web-X` tags within it, you can edit this file as you wish in order to match your needs.
 
-### Styling and assets
+## Styling and assets
 
 Any css files you import will automatically be bundled into on big css file and attached to all of your html files.
 
