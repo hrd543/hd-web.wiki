@@ -2,6 +2,8 @@
 
 A set of open source packages to help you quickly create static websites with a splash of interactivity using the html, css and js you already know.
 
+**If you like JSX but only need a bit of interactivity**, give hd-web a try!
+
 ## When should I use it?
 
 Typically, a website will be mostly static except for the addition of some event listeners to listen for clicks, drags or resize events.
