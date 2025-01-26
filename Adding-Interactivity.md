@@ -28,6 +28,10 @@ Now, for each instance of `Component` which is used inside your site, we will ca
 
 [I've called the hook `useFunc`, similar to how React titles hooks with `useX` - this is just a convention I thought I'd use, it's not strictly necessary but can help avoid naming conflicts between components and their interactive functions.]
 
+### What if I have multiple pages?
+
+Each hook will only be run on the pages it was called on, with those specific arguments; there's no need to check for the page and only run conditionally as this will be done under the hood!
+
 ## Accessing specific elements
 
 You're probably going to want to get a reference to the instance of your component in your hooks, most likely using `document.querySelector(...)`.
