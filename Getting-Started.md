@@ -6,9 +6,9 @@ When you're done, running `npm run build` will build the site into html, css and
 
 ## The Basics
 
-Open `src/index.tsx` and explore the hello world example- it contains a page function, which is the default export.
+Open `src/index.tsx` and explore the hello world example- it contains a `Site` function, which is the default export.
 
-This page function will dictate your site's content by returning an object containing `body` - this will be the html body content for this specific page.
+This function will dictate your site's content by returning an object containing `body` - this will be the html body content for this specific page.
 
 Try changing the jsx inside the body to see it update on the server (it should reload the page automatically if you're still running the dev server, otherwise run `npm run dev` to start it if you haven't already)
 
@@ -23,7 +23,7 @@ In order to create subpages, hd-web uses dynamic routing.
 Add a `routes` object after the `body` prop in your page function, like so
 
 ```
-const App: Page = () => ({
+const App: Site = () => ({
   ...,
   body: <div>Hello world!</div>,
   routes: {}
@@ -35,11 +35,12 @@ Each key of this `routes` object defines a subpage, and the value is another pag
 So, if you wanted an about page, you might have:
 
 ```
-const App: Page = () => ({
+const App: Site = () => ({
   ...
   body: <div>Hello world!</div>,
   routes: {
     about: () => ({
+      ...,
       body: <div>About!</div>
     })
   }
