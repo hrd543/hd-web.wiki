@@ -12,6 +12,8 @@ This page function will dictate your site's content by returning an object conta
 
 Try changing the jsx inside the body to see it update on the server (it should reload the page automatically if you're still running the dev server, otherwise run `npm run dev` to start it if you haven't already)
 
+It also contains meta information contained within the `head` element via the `head`, `title` and optional `description` props. These can be used, among other things, to add fonts to your site or improve its SEO.
+
 You've now built your first page, but what if we want to create a subpage, like `example.com/about`?
 
 ## Subpages
@@ -22,6 +24,7 @@ Add a `routes` object after the `body` prop in your page function, like so
 
 ```
 const App: Page = () => ({
+  ...,
   body: <div>Hello world!</div>,
   routes: {}
 })
@@ -33,6 +36,7 @@ So, if you wanted an about page, you might have:
 
 ```
 const App: Page = () => ({
+  ...
   body: <div>Hello world!</div>,
   routes: {
     about: () => ({
@@ -44,13 +48,15 @@ const App: Page = () => ({
 
 Try going to `localhost:8080/about` to see your second page!
 
-Each page must have some body content, and may optionally have subpages, like our about page, meaning the about page could also have subpages if we added a `routes` object after the `body` prop.
+Each page must have some body content, a title, and may optionally have subpages, like our about page, meaning the about page could also have subpages if we added a `routes` object after the `body` prop.
+
+If you don't specify the `head` prop on a subpage, it'll use the html from the entry page, meaning you really only need to specify the `head` on your entry point in order to have all other pages use a similar template.
 
 (The page functions can be asynchronous, which could be useful if you wanted to fetch a list of blog posts for example)
 
 ## 404 Content
 
-If you want to customise your 404 pages, you can use the `content404` prop on the page to do so. Providing this will create a `404.html` page at the given location with the given body.
+If you want to customise your 404 pages, just add a route with the key `404` as you would any other page.
 
 ## Using custom components
 
@@ -67,14 +73,6 @@ export const Header: JSX.FuncComponent<HeaderProps> = (props) => {...}
 If you've used React before, then this will be familiar as a functional component, where we use `hd-web/jsx` for the types (similar to `React.FC`)
 
 You can then use the component via `<Header />` in any or all of your pages.
-
-## HTML template
-
-Hd-web uses a single `index.html` file as a template for building all your pages.
-
-If you're using `hd-web/create` (recommended), then this file is ready to go with everything needed to work out of the box.
-
-However, you may wish to modify this template to add metadata, or to add things like fonts. as long as you don't edit the `%hd-web-X` tags within it, you can edit this file as you wish in order to match your needs.
 
 ## Styling and assets
 
