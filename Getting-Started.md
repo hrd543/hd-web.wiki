@@ -30,7 +30,7 @@ const App: SiteFunction = () => ({
 })
 ```
 
-Each key of this `routes` object defines a subpage of type `SubPageFunction`, and the value is another page, similar the one above.
+Each key of this `routes` object defines a subpage of type `SubPageFunction`, and the value is another page, similar to the one above.
 
 So, if you wanted an about page, you might have:
 
@@ -41,6 +41,7 @@ const App: SiteFunction = () => ({
   routes: {
     about: () => ({
       ...,
+      title: "About",
       body: <div>About!</div>
     })
   }
