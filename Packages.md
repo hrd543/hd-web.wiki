@@ -1,7 +1,3 @@
-## adapters
-
-Provides adapters which can be used with the build function in order to build for specific platforms like Cloudflare Pages
-
 ## build-package
 
 This is used internally by the other packages and should not be used outside this monorepo
@@ -39,3 +35,7 @@ Don't use in production as it is incredibly basic and only includes minimal func
 ## jsx
 
 Provides types and functionality to turn jsx into an html string.
+
+## utils-cloudflare
+
+Provides adapters and worker functions to use if building your site for Cloudflare Pages
