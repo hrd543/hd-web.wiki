@@ -17,7 +17,7 @@ If you want to create one, you tend to have a few options:
 Option 1 is easy to use if you already know how, but can be confusing in some cases, particularly when trying to render something server side.
 It can also be overkill and end up including unnecessary js if all you want to do is build a static site.
 
-Option 2 can ship with minimal js, but still has a learning curve and may require you to do things "their way". If you change your mind about a particular builder, you may have to change a lot of code to get it to work with another.
+Option 2 is a much better fit for static sites, but including js per component can be cumbersome. It can also be a bit overkill when you know you only need a very simple site, and it uses file-based routing.
 
 Option 3 gives you more control, but comes at the cost developer experience. If you find yourself reusing any html (like a header), you need to start copy and pasting html or using html templates with js.
 
