@@ -51,3 +51,11 @@ You can also make the `title` and `description` functions so that they are in li
 title: (blog) => blog.title,
 description: (blog) => blog.description,
 ```
+
+### Dynamic routes
+
+You can also generate dynamic routes using the site data by making routes a function:
+
+```
+routes: (blogs) => Object.keys(blogs).reduce((all, b) => ({ ...all, [b]: BlogPage }), {})
+```
