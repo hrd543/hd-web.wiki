@@ -33,6 +33,7 @@ registerClient(Test, TestClient)
 import { Component } from "hd-web"
 
 export default class TestClient extends Component {
+  static key = "Test"
   // What goes here?
 }
 ```
@@ -42,6 +43,8 @@ In this example, one `TestClient` class will be initialised per instance of the 
 For example, `TestClient` would receive the `div` element in this case.
 
 It's important that any client classes be the default export within a file whose name ends with `.client.ts`. This is so that hd-web can optimise the js to only include the components which were actually used in your site.
+
+Each client component class must have a unique key associated with it, in this case it's `Test`.
 
 This is already quite useful, as it would allow us to run functions when our element is loaded into the DOM (via the constructor), however, what should actually go in the component class?
 
@@ -72,6 +75,8 @@ export default class TestClient extends Component {
 ```
 
 And that's it! You can add multiple listeners to the same element, and add them to any element within your component as long as your associated client class has a matching method on it.
+
+All events will be automatically passed into your client class's method. You can access types for the events via the `Html` import from hd-web, like `Html.TypedMouseEvent<HTMLButtonElement>`
 
 ## Referencing DOM elements
 
@@ -111,4 +116,14 @@ To make a prop available on the client, start its name with an underscore, like 
 
 Access them in your client component via `this.props`
 
-All client props must be strings so that they can be serialised properly.
+All client props must be primitives so that they can be serialised properly.
+
+## Things to remember
+
+- Add listeners with `$click`
+- Reference DOM elements via `ref`
+- Client components must have a unique key via `static key = "..."`
+- Client components must be the default export
+- Client components must be in a file whose name ends with `.client.ts`
+- Only code which is in a client component class will be run on the client, so put any side effects inside the constructor
+- Only props which start with an underscore are included in the client; they must be primitives
