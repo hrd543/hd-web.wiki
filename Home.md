@@ -31,8 +31,6 @@ This means all of your page's html is generated on build, with no special hydrat
 
 If you don't want any interactivity in a component, leave it as-is and no js will accompany it at all, meaning a truly static site won't contain any js.
 
-If you do want some interactivity, use the `interact` function from `@hd-web/build` (more on that later) to add any number of js functions which will be run on the client on load.
+If you do want some interactivity, you can associate each component with a class which will be initialised on the client. See the [Adding interactivity](https://github.com/hrd543/hd-web/wiki/Adding-Interactivity) section for more details.
 
-And that's it! Apart from a few specifics, your site will end up being almost entirely vanilla html, css and js which you can port to a different framework (or none at all) if you so choose.
-
-Start with the "Getting Started" section to begin creating your first static site!
+And that's it! See the [Getting Started](https://github.com/hrd543/hd-web/wiki/Getting-Started) section to begin creating your first static site!
