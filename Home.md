@@ -34,3 +34,7 @@ If you don't want any interactivity in a component, leave it as-is and no js wil
 If you do want some interactivity, you can associate each component with a class which will be initialised on the client. See the [Adding interactivity](https://github.com/hrd543/hd-web/wiki/Adding-Interactivity) section for more details.
 
 And that's it! See the [Getting Started](https://github.com/hrd543/hd-web/wiki/Getting-Started) section to begin creating your first static site!
+
+## Examples
+
+Have a look at [some examples](https://github.com/hrd543/hd-web/tree/master/packages/examples) to see an hd-web site in action
