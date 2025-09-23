@@ -10,7 +10,7 @@ Open `src/index.tsx` and explore the hello world example - it contains a `Site` 
 
 This object will dictate your site's content by defining the root page (found at `/`) and the content which will be found in every page's `head` element (this can be overriden per page).
 
-Navigate to `src/Home.tsx` and you'll see the home `Page`. Each page contains some meta info like its title and optional description, as well as the `content` to be displayed within the `body`. This is just a `FuncComponent` which should return the html to show on your page.
+Navigate to `src/Home.tsx` and you'll see the home `Page`. Each page contains some meta info like its title and optional description, as well as the `content` to be displayed within the `body`. This is just a `View` which should return the html to show on your page.
 
 Try changing the jsx inside `content` to see it update on the server (it should reload the page automatically if you're still running the dev server, otherwise run `npm run dev` to start it if you haven't already)
 
@@ -65,9 +65,9 @@ One of the advantages of using jsx over regular html is creating reusable compon
 Let's say you had a header component which you wanted to be visible on every page (or even across different projects). you might do something like:
 
 ```
-import { type FuncComponent } from "hd-web"
+import { type View } from "hd-web"
 
-export const Header: FuncComponent<HeaderProps> = (props) => {...}
+export const Header: View<HeaderProps> = (props) => {...}
 ```
 
 If you've used React before, then this will be familiar as a functional component, where we use `hd-web` for the types (similar to `React.FC`)
